@@ -1,7 +1,9 @@
 import { defineConfig } from 'tsdown';
 
 export default defineConfig({
-  entry: {},
+  entry: {
+    palettes: 'src/palettes.ts',
+  },
   format: 'esm',
   platform: 'browser',
   target: 'es2022',
