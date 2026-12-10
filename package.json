@@ -27,9 +27,12 @@
     "build": "tsdown",
     "dev": "tsdown --watch",
     "typecheck": "tsc --noEmit",
+    "lint": "oxlint",
     "prepublishOnly": "pnpm run build"
   },
   "devDependencies": {
+    "@cloudflare/oxlint-config": "0.2.0",
+    "oxlint": "1.96.0",
     "tsdown": "^0.23.8",
     "tsrs": "7.1.0-rc.1",
     "typescript": "^7.0.2"
