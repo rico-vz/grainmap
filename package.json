@@ -18,6 +18,10 @@
   "type": "module",
   "sideEffects": false,
   "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
     "./palettes": {
       "types": "./dist/palettes.d.ts",
       "default": "./dist/palettes.js"
