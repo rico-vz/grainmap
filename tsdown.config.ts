@@ -33,6 +33,7 @@ const trimShaders = {
 export default defineConfig({
   entry: {
     index: 'src/index.ts',
+    presets: 'src/presets.ts',
     palettes: 'src/palettes.ts',
   },
   format: 'esm',
