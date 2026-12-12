@@ -42,9 +42,19 @@
     "lint": "oxlint",
     "prepublishOnly": "pnpm run build"
   },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
   "devDependencies": {
     "@cloudflare/oxlint-config": "0.2.0",
+    "@types/react": "^19.3.3",
     "oxlint": "1.96.0",
+    "react": ">=18",
     "tsdown": "^0.23.8",
     "tsrs": "7.1.0-rc.1",
     "typescript": "^7.0.2"
