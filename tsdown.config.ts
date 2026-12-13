@@ -34,6 +34,7 @@ export default defineConfig({
   entry: {
     index: 'src/index.ts',
     react: 'src/react.ts',
+    element: 'src/element.ts',
     presets: 'src/presets.ts',
     palettes: 'src/palettes.ts',
   },

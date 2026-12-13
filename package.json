@@ -26,6 +26,10 @@
       "types": "./dist/react.d.ts",
       "default": "./dist/react.js"
     },
+    "./element": {
+      "types": "./dist/element.d.ts",
+      "default": "./dist/element.js"
+    },
     "./presets": {
       "types": "./dist/presets.d.ts",
       "default": "./dist/presets.js"
