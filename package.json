@@ -48,6 +48,8 @@
     "dev": "tsdown --watch",
     "typecheck": "tsc --noEmit",
     "lint": "oxlint",
+    "lint:package": "publint --strict && attw --pack . --profile esm-only",
+    "size": "size-limit",
     "prepublishOnly": "pnpm run build"
   },
   "peerDependencies": {
@@ -59,12 +61,52 @@
     }
   },
   "devDependencies": {
+    "@arethetypeswrong/cli": "^0.18.5",
     "@cloudflare/oxlint-config": "0.2.0",
+    "@size-limit/preset-small-lib": "^14.3.0",
     "@types/react": "^19.3.3",
     "oxlint": "1.96.0",
+    "publint": "^0.3.25",
     "react": ">=18",
+    "size-limit": "^14.3.0",
     "tsdown": "^0.23.8",
     "tsrs": "7.1.0-rc.1",
     "typescript": "^7.0.2"
-  }
+  },
+  "size-limit": [
+    {
+      "name": "core: GrainMapRenderer + defaults",
+      "path": "dist/index.js",
+      "import": "{ GrainMapRenderer }",
+      "limit": "9.5 kB"
+    },
+    {
+      "name": "react: all components",
+      "path": "dist/react.js",
+      "import": "*",
+      "ignore": [
+        "react",
+        "react/jsx-runtime"
+      ],
+      "limit": "14.5 kB"
+    },
+    {
+      "name": "element: <grain-map> with all presets",
+      "path": "dist/element.js",
+      "import": "{ defineGrainMapElement }",
+      "limit": "13.5 kB"
+    },
+    {
+      "name": "presets: one group",
+      "path": "dist/presets.js",
+      "import": "{ wrapped }",
+      "limit": "1.5 kB"
+    },
+    {
+      "name": "palettes: one palette",
+      "path": "dist/palettes.js",
+      "import": "{ logoCyan }",
+      "limit": "200 B"
+    }
+  ]
 }
