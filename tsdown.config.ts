@@ -33,6 +33,7 @@ const trimShaders = {
 export default defineConfig({
   entry: {
     index: 'src/index.ts',
+    react: 'src/react.ts',
     presets: 'src/presets.ts',
     palettes: 'src/palettes.ts',
   },
@@ -42,4 +43,11 @@ export default defineConfig({
   dts: true,
   clean: true,
   plugins: [trimShaders],
+  inputOptions: {
+    onLog(level, log, handler) {
+      if (log.code === 'MODULE_LEVEL_DIRECTIVE' && log.id?.endsWith('react.ts')) {return;}
+
+      handler(level, log);
+    },
+  },
 });
