@@ -15,6 +15,12 @@
     "custom-element"
   ],
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rico-vz/grainmap.git"
+  },
+  "homepage": "https://github.com/rico-vz/grainmap#readme",
+  "bugs": "https://github.com/rico-vz/grainmap/issues",
   "type": "module",
   "sideEffects": false,
   "exports": {
