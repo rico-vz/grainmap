@@ -1,6 +1,6 @@
 {
   "name": "grainmap",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Gradient maps and film grain with WebGL2 and SVG renderers and Wrapped 2026 presets.",
   "keywords": [
     "gradient-map",
