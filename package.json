@@ -56,7 +56,7 @@
     "lint": "oxlint",
     "lint:package": "publint --strict && attw --pack . --profile esm-only",
     "size": "size-limit",
-    "prepublishOnly": "pnpm run build"
+    "prepublishOnly": "npm run build"
   },
   "peerDependencies": {
     "react": ">=18"
