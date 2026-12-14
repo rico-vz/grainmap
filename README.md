@@ -1,5 +1,7 @@
 # Grainmap
 
+[![npm](https://img.shields.io/npm/v/grainmap)](https://www.npmjs.com/package/grainmap)
+
 Grainmap lets you easily use gradient maps and film grain for images, GIFs, video, canvas or built-in looping backgrounds inspired by Spotify Wrapped 2026 using WebGL2 & SVG renderers.
 
 - **Core** (`grainmap`): Standalone WebGL2 renderer (~9 KB brotli).
